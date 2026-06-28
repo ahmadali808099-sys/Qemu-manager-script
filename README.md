@@ -1,0 +1,1 @@
+# Qemu-manager-script
